@@ -1,0 +1,13 @@
+{
+  "name": "vcp",
+  "version": "1.0.0",
+  "description": "Compress videos to MP4 (H.264) and WebM (VP9) for the web",
+  "bin": {
+    "vcp": "./bin/cli.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
